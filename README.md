@@ -2,7 +2,7 @@
 
 > A visual, explainable fraud-operations platform built with Hugging Face datasets, machine learning, FastAPI, Next.js, LangChain prompts, and Hugging Face hosted inference.
 
-> **Important:** Sentinel is an educational demonstration using synthetic PaySim-style data. It supports human-led investigation and does not make autonomous fraud decisions.
+> **Important:** Sentinel is an educational demonstration using synthetic PaySim-style data. It supports human-led investigation and does not make autonomous fraud decisions...
 
 ## Why Sentinel?
 
